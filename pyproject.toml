@@ -13,7 +13,7 @@ dependencies = [
     "go-task-bin==3.55.0",
     "gpiod==2.6.0",
     "gpiodevice==0.1.0",
-    "idna==3.20",
+    "idna==3.21",
     "inky==2.7.1",
     "multidict==7.2.1",
     "numpy==2.5.5",
