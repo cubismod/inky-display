@@ -16,7 +16,7 @@ dependencies = [
     "idna==3.22",
     "inky==2.8.0",
     "multidict==7.3.0",
-    "numpy==2.5.5",
+    "numpy==2.6.0",
     "pillow==12.3.0",
     "propcache==0.5.4",
     "pydantic==2.14.4",
